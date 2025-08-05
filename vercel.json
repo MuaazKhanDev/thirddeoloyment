@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/index.html" },
+    { "source": "/Lists", "destination": "/Lists.html" },
+    { "source": "/forms", "destination": "/forms.html" },
+    { "source": "/headers-footers", "destination": "/headers-footers.html" },
+    { "source": "/tables", "destination": "/tables.html" }
+  ]
+}
